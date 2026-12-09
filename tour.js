@@ -6,10 +6,16 @@
    --------------------------------------------------------------- */
 
 const TOUR = [
+  { date: "2027-01-08", city: "Bruxelles",   venue: "Bloody Louis",            kind: "Showcase", tags: ["Belgique"], state: "soon" },
   { date: "2027-01-09", city: "Le Mans",     venue: "Antares Arena",           kind: "Showcase", tags: [],           state: "onsale", url: "https://www.unideal.fr/nocturne" },
+  { date: "2027-01-24", city: "Phuket",      venue: "Café Dubai",              kind: "Showcase", tags: ["Thaïlande"], state: "soon" },
   { date: "2027-01-29", city: "Rennes",      venue: "L'Étage",                 kind: "Concert",  tags: [],           state: "soldout" },
   { date: "2027-01-29", city: "Rennes",      venue: "L'Espace Club",           kind: "Showcase", tags: [],           state: "onsale", url: "https://shotgun.live/fr/events/niro-x-l-espace-club" },
+  { date: "2027-02-05", city: "Genève",      venue: "Uptown",                  kind: "Showcase", tags: ["Suisse"],   state: "soon" },
+  { date: "2027-03-13", city: "Saint-Denis", venue: "NORDEV",                  kind: "Showcase", tags: ["La Réunion"], state: "soon" },
+  { date: "2027-03-14", city: "Saint-Pierre", venue: "FESTI",                  kind: "Showcase", tags: ["La Réunion"], state: "soon" },
   { date: "2027-03-20", city: "Avignon",     venue: "Salle de l'Étoile",       kind: "Concert",  tags: [],           state: "onsale", url: "https://www.francebillet.com/event/niro-tournee-salle-de-letoile-chateaurenard-22426596" },
+  { date: "2027-03-26", city: "Toulouse",    venue: "L'Étoile",                kind: "Showcase", tags: [],           state: "soon" },
   { date: "2027-04-02", city: "Toulouse",    venue: "Salle Interférence",      kind: "Concert",  tags: [],           state: "onsale", url: "https://spectacles.bleucitron.net/reserver/niro-interference-balma/10783" },
   { date: "2027-04-03", city: "Bordeaux",    venue: "Salle du Grand Parc",     kind: "Concert",  tags: [],           state: "soldout" },
   { date: "2027-04-09", city: "Amiens",      venue: "Zénith Amiens",           kind: "Concert",  tags: [],           state: "soldout" },
@@ -143,7 +149,7 @@ const render = () => {
   const subEl = document.getElementById("hero-sub");
   if (subEl) {
     const cities = new Set(items.map((i) => i.city)).size;
-    subEl.textContent = `${cities} villes · France · Belgique`;
+    subEl.textContent = `${cities} villes · France · Belgique · Suisse · Thaïlande · La Réunion`;
   }
 
   observeRows();
