@@ -16,7 +16,7 @@ const TOUR = [
   { date: "2027-03-14", city: "Saint-Pierre", venue: "FESTI",                  kind: "Showcase", tags: ["La Réunion"], state: "soon" },
   { date: "2027-03-20", city: "Avignon",     venue: "Salle de l'Étoile",       kind: "Concert",  tags: [],           state: "onsale", url: "https://www.francebillet.com/event/niro-tournee-salle-de-letoile-chateaurenard-22426596" },
   { date: "2027-03-26", city: "Toulouse",    venue: "L'Étoile",                kind: "Showcase", tags: [],           state: "soon" },
-  { date: "2027-04-02", city: "Toulouse",    venue: "Salle Interférence",      kind: "Concert",  tags: [],           state: "onsale", url: "https://spectacles.bleucitron.net/reserver/niro-interference-balma/10783" },
+  { date: "2027-04-02", city: "Toulouse",    venue: "Salle Interférence",      kind: "Concert",  tags: [],           state: "soldout" },
   { date: "2027-04-03", city: "Bordeaux",    venue: "Salle du Grand Parc",     kind: "Concert",  tags: [],           state: "soldout" },
   { date: "2027-04-09", city: "Amiens",      venue: "Zénith Amiens",           kind: "Concert",  tags: [],           state: "soldout" },
   { date: "2027-04-10", city: "Rennes",      venue: "BOOMIN FEST",             kind: "Festival", tags: [],           state: "onsale", url: "https://shotgun.live/fr/events/boomin-fest-rennes-liberte" },
