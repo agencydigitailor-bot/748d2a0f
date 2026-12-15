@@ -6,7 +6,7 @@
    --------------------------------------------------------------- */
 
 const TOUR = [
-  { date: "2027-01-08", city: "Bruxelles",   venue: "Bloody Louis",            kind: "Showcase", tags: ["Belgique"], state: "soon" },
+  { date: "2027-01-08", city: "Bruxelles",   venue: "Bloody Louis",            kind: "Showcase", tags: ["Belgique"], state: "onsale", url: "https://www.bloodylouis.be/tickets" },
   { date: "2027-01-09", city: "Le Mans",     venue: "Antares Arena",           kind: "Showcase", tags: [],           state: "onsale", url: "https://www.unideal.fr/nocturne" },
   { date: "2027-01-24", city: "Phuket",      venue: "Café Dubai",              kind: "Showcase", tags: ["Thaïlande"], state: "soon" },
   { date: "2027-01-29", city: "Rennes",      venue: "L'Étage",                 kind: "Concert",  tags: [],           state: "soldout" },
