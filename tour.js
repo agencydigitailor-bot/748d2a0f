@@ -12,7 +12,7 @@ const TOUR = [
   { date: "2027-01-29", city: "Rennes",      venue: "L'Étage",                 kind: "Concert",  tags: [],           state: "soldout" },
   { date: "2027-01-29", city: "Rennes",      venue: "L'Espace Club",           kind: "Showcase", tags: [],           state: "onsale", url: "https://shotgun.live/fr/events/niro-x-l-espace-club" },
   { date: "2027-02-05", city: "Genève",      venue: "Uptown",                  kind: "Showcase", tags: ["Suisse"],   state: "soon" },
-  { date: "2027-03-13", city: "Saint-Denis", venue: "NORDEV",                  kind: "Showcase", tags: ["La Réunion"], state: "soon" },
+  { date: "2027-03-13", city: "Saint-Denis", venue: "NORDEV",                  kind: "Showcase", tags: ["La Réunion"], state: "onsale", url: "https://www.billetplus.re/evenement/kartel-urban-live-int-2027" },
   { date: "2027-03-14", city: "Saint-Pierre", venue: "FESTI",                  kind: "Showcase", tags: ["La Réunion"], state: "soon" },
   { date: "2027-03-20", city: "Avignon",     venue: "Salle de l'Étoile",       kind: "Concert",  tags: [],           state: "onsale", url: "https://www.francebillet.com/event/niro-tournee-salle-de-letoile-chateaurenard-22426596" },
   { date: "2027-03-26", city: "Toulouse",    venue: "L'Étoile",                kind: "Showcase", tags: [],           state: "soon" },
