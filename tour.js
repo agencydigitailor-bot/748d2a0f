@@ -27,7 +27,10 @@ const TOUR = [
   { date: "2027-05-05", city: "Lille",       venue: "Zénith Lille",            kind: "Concert",  tags: [],           state: "onsale", url: "https://shotgun.live/fr/events/rawww-verone-niro-zenith-lille" },
   { date: "2027-05-14", city: "Montpellier", venue: "Rockstore",               kind: "Concert",  tags: [],           state: "soldout" },
   { date: "2027-05-15", city: "Marseille",   venue: "Hangar à Sucre",          kind: "Concert",  tags: [],           state: "onsale", url: "https://www.fnacspectacles.com/event/niro-tournee-le-hangar-a-sucre-22466199/" },
-  { date: "2027-05-22", city: "Nantes",      venue: "BOOMIN FEST",             kind: "Festival", tags: [],           state: "onsale", url: "https://linktr.ee/BoominFestNantes2027" }
+  { date: "2027-05-22", city: "Nantes",      venue: "BOOMIN FEST",             kind: "Festival", tags: [],           state: "onsale", url: "https://linktr.ee/BoominFestNantes2027" },
+  { date: "2027-06-13", city: "Montréal",    venue: "Olympia",                 kind: "Concert",  tags: ["Canada"],   state: "soon" },
+  { date: "2027-08-28", city: "Dijon",       venue: "Golden Coast",            kind: "Festival", tags: [],           state: "soon" },
+  { date: "2027-10-08", city: "Paris",       venue: "Accor Arena Bercy",       kind: "Concert",  tags: [],           state: "soon" }
 ];
 
 /* --------------------------------------------------------------- */
@@ -150,7 +153,7 @@ const render = () => {
   const subEl = document.getElementById("hero-sub");
   if (subEl) {
     const cities = new Set(items.map((i) => i.city)).size;
-    subEl.textContent = `${cities} villes · France · Belgique · Suisse · Thaïlande · La Réunion`;
+    subEl.textContent = `${cities} villes · France · Belgique · Suisse · Canada · Thaïlande · La Réunion`;
   }
 
   observeRows();
