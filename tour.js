@@ -30,7 +30,7 @@ const TOUR = [
   { date: "2027-05-22", city: "Nantes",      venue: "BOOMIN FEST",             kind: "Festival", tags: [],           state: "onsale", url: "https://linktr.ee/BoominFestNantes2027" },
   { date: "2027-06-13", city: "Montréal",    venue: "Olympia",                 kind: "Concert",  tags: ["Canada"],   state: "soon" },
   { date: "2027-08-28", city: "Dijon",       venue: "Golden Coast",            kind: "Festival", tags: [],           state: "soon" },
-  { date: "2027-10-08", city: "Paris",       venue: "Accor Arena Bercy",       kind: "Concert",  tags: [],           state: "soon" }
+  { date: "2027-10-08", city: "Paris",       venue: "Accor Arena Bercy",       kind: "Concert",  tags: [],           state: "onsale", url: "https://linktr.ee/niro2027" }
 ];
 
 /* --------------------------------------------------------------- */
